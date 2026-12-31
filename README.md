@@ -1,90 +1,92 @@
 # Rodark 🤖
 
-**Rodark** est un assistant virtuel intelligent basé sur Python, conçu pour interagir via la voix, fournir des informations en temps réel et contrôler des périphériques matériels (comme des LEDs APA102). 
+**English** · [Français](README.fr.md)
 
-Que ce soit pour jouer de la musique, consulter la météo, rechercher des informations sur Wikipédia ou simplement discuter, Rodark est là pour vous aider.
+**Rodark** is a smart virtual assistant written in Python. It talks with you, gives real-time information and controls hardware such as APA102 LEDs.
 
----
-
-## 🌟 Fonctionnalités
-
-- 🎙️ **Reconnaissance Vocale** : Utilise Google Speech Recognition pour comprendre vos commandes.
-- 🗣️ **Synthèse Vocale (TTS)** : Répond vocalement via `pyttsx3` ou `gTTS`.
-- 🎵 **Divertissement** :
-  - Joue n'importe quelle chanson directement sur YouTube.
-  - Raconte des blagues pour détendre l'atmosphère.
-- ℹ️ **Informations & Recherche** :
-  - Résumés Wikipédia sur n'importe quel sujet ou personne.
-  - Recherche Google intégrée avec traduction automatique.
-  - Rapports météo détaillés (température, humidité, météo actuelle).
-- 🕒 **Utilitaires** : Donne l'heure et la date actuelle.
-- 💡 **Rétroaction Visuelle** : Support pour les LEDs APA102 (DotStar) pour indiquer les états de l'assistant (écoute, réflexion, parole).
-- ⚙️ **Commandes Système** : Possibilité de redémarrer le système à la voix.
+Whether you want to play music, check the weather, look something up on Wikipedia or simply chat, Rodark is there to help.
 
 ---
 
-## 🏗️ Structure du Projet
+## 🌟 Features
 
-Le projet est divisé en plusieurs modules clés :
+- 🎙️ **Speech recognition**: uses Google Speech Recognition to understand your commands.
+- 🗣️ **Text-to-speech (TTS)**: answers out loud through `pyttsx3` or `gTTS`.
+- 🎵 **Entertainment**:
+  - Plays any song directly on YouTube.
+  - Tells jokes to lighten the mood.
+- ℹ️ **Information and search**:
+  - Wikipedia summaries on any topic or person.
+  - Built-in Google search with automatic translation.
+  - Detailed weather reports (temperature, humidity, current conditions).
+- 🕒 **Utilities**: gives the current time and date.
+- 💡 **Visual feedback**: supports APA102 (DotStar) LEDs to show what the assistant is doing (listening, thinking, speaking).
+- ⚙️ **System commands**: can restart the system by voice.
 
-- **`main.py`** : Le point d'entrée principal. Il gère la boucle d'écoute et la logique de base des commandes.
-- **`action.py`** : Contient la logique complexe pour les recherches Google, Wikipédia, la météo et la gestion du temps.
-- **`pixels.py`** : Gère les effets lumineux des LEDs APA102 pour une interaction visuelle.
-- **`valib.py`** : Un module alternatif utilisant `gTTS` pour une synthèse vocale plus naturelle (notamment en français).
-- **`apa102.py`** : Interface de bas niveau pour le matériel LED.
+---
+
+## 🏗️ Project structure
+
+The project is split into a few key modules:
+
+- **`main.py`**: the main entry point. It handles the listening loop and the basic command logic.
+- **`action.py`**: the more complex logic for Google and Wikipedia searches, the weather and time.
+- **`pixels.py`**: the light effects of the APA102 LEDs, for visual interaction.
+- **`valib.py`**: an alternative module that uses `gTTS` for a more natural voice (especially in French).
+- **`apa102.py`**: low-level interface for the LED hardware.
 
 ---
 
 ## 🛠️ Installation
 
-### Prérequis
+### Requirements
 
 - Python 3.x
-- Un microphone fonctionnel
-- (Optionnel) Matériel LED APA102 (pour le support visuel)
+- A working microphone
+- (Optional) APA102 LED hardware, for the visual feedback
 
-### Étapes
+### Steps
 
-1. **Cloner le projet** :
+1. **Clone the project**:
    ```bash
-   git clone <url-du-repo>
-   cd Rodark
+   git clone https://github.com/Leddycia/RODARK.git
+   cd RODARK
    ```
 
-2. **Créer un environnement virtuel** (recommandé) :
+2. **Create a virtual environment** (recommended):
    ```bash
    python -m venv venv
-   source venv/bin/activate  # Sur Windows: venv\Scripts\activate
+   source venv/bin/activate  # On Windows: venv\Scripts\activate
    ```
 
-3. **Installer les dépendances** :
+3. **Install the dependencies**:
    ```bash
    pip install -r requirements.txt
    ```
 
-4. **Configuration additionnelle** :
-   Certaines bibliothèques comme `PyAudio` peuvent nécessiter des dépendances système supplémentaires (ex: `portaudio`).
+4. **Extra setup**:
+   Some libraries such as `PyAudio` may need additional system dependencies (for example `portaudio`).
 
 ---
 
-## 🚀 Utilisation
+## 🚀 Usage
 
-Pour lancer l'assistant, exécutez simplement :
+To start the assistant, simply run:
 
 ```bash
 python main.py
 ```
 
-### Exemples de commandes
+### Example commands
 
-- *"Play Bohemian Rhapsody"* -> Lance la chanson sur YouTube.
-- *"Tell me the time"* -> Rodark vous donne l'heure actuelle.
-- *"Who is Albert Einstein"* -> Donne un résumé Wikipédia.
-- *"Tell me a joke"* -> Rodark vous raconte une blague.
-- *"How is the weather in Paris"* -> (Fonctionnalité en cours d'intégration dans la boucle principale).
+- *"Play Bohemian Rhapsody"* -> Plays the song on YouTube.
+- *"Tell me the time"* -> Rodark gives you the current time.
+- *"Who is Albert Einstein"* -> Gives a Wikipedia summary.
+- *"Tell me a joke"* -> Rodark tells you a joke.
+- *"How is the weather in Paris"* -> (Being integrated into the main loop.)
 
 ---
 
 ## 📝 Notes
 
-Le projet est actuellement en cours de développement ("in construction"). Il peut y avoir des erreurs occasionnelles ou des fonctionnalités partiellement implémentées (comme la gestion complète de la météo dans `main.py`).
+The project is still under construction. You may run into occasional errors or partly implemented features (such as full weather support in `main.py`).
